@@ -1,0 +1,242 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>خدمات الويب - واتساب</title>
+<style>
+  body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    margin: 0;
+    padding: 0;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    color: white;
+    background: linear-gradient(270deg, #ff6a00, #ee0979, #00c6ff, #f9d423);
+    background-size: 800% 800%;
+    animation: gradientBG 20s ease infinite;
+  }
+
+  @keyframes gradientBG {
+    0% { background-position: 0% 50%; }
+    50% { background-position: 100% 50%; }
+    100% { background-position: 0% 50%; }
+  }
+
+  header {
+    text-align: center;
+    padding: 30px 0;
+    background: rgba(0,0,0,0.3);
+    box-shadow: 0 4px 10px rgba(0,0,0,0.3);
+  }
+
+  nav a {
+    margin: 0 15px;
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+    transition: color 0.3s;
+  }
+  nav a:hover { color: #ffd700; }
+
+  section {
+    padding: 50px 20px;
+    max-width: 1000px;
+    margin: 30px auto;
+    background: rgba(0,0,0,0.35);
+    border-radius: 15px;
+  }
+
+  .service {
+    padding: 25px;
+    margin: 20px 0;
+    border-radius: 15px;
+    background: rgba(255,255,255,0.1);
+    box-shadow: 0 6px 15px rgba(0,0,0,0.3);
+    transition: transform 0.3s, box-shadow 0.3s;
+  }
+
+  .service:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 25px rgba(0,0,0,0.5);
+  }
+
+  h2, h3 { margin-top: 0; }
+
+  /* أزرار احترافية */
+  .btn {
+    display: inline-block;
+    padding: 14px 28px;
+    border-radius: 50px;
+    text-decoration: none;
+    font-weight: bold;
+    color: white;
+    background: linear-gradient(45deg, #ff6a00, #ee0979);
+    box-shadow: 0 5px 15px rgba(0,0,0,0.3);
+    transition: all 0.4s ease;
+    position: relative;
+    overflow: hidden;
+  }
+
+  .btn::before {
+    content: '';
+    position: absolute;
+    top: 0; left: -100%;
+    width: 100%; height: 100%;
+    background: rgba(255,255,255,0.2);
+    transform: skewX(-20deg);
+    transition: 0.5s;
+  }
+
+  .btn:hover::before {
+    left: 200%;
+  }
+
+  .btn:hover {
+    transform: scale(1.05);
+    box-shadow: 0 8px 25px rgba(0,0,0,0.5);
+  }
+
+  form input, form textarea {
+    width: 100%;
+    padding: 12px;
+    margin: 8px 0 15px 0;
+    border-radius: 8px;
+    border: none;
+    font-size: 16px;
+  }
+
+  form button {
+    width: 100%;
+    padding: 14px;
+    border: none;
+    font-size: 18px;
+    border-radius: 50px;
+    cursor: pointer;
+    color: white;
+    background: linear-gradient(45deg, #ff6a00, #ee0979);
+    box-shadow: 0 5px 15px rgba(0,0,0,0.3);
+    transition: all 0.4s ease;
+    position: relative;
+    overflow: hidden;
+  }
+
+  form button::before {
+    content: '';
+    position: absolute;
+    top: 0; left: -100%;
+    width: 100%; height: 100%;
+    background: rgba(255,255,255,0.2);
+    transform: skewX(-20deg);
+    transition: 0.5s;
+  }
+  form button:hover::before { left: 200%; }
+  form button:hover { transform: scale(1.05); box-shadow: 0 8px 25px rgba(0,0,0,0.5); }
+
+  footer {
+    text-align: center;
+    padding: 25px;
+    background: rgba(0,0,0,0.3);
+    margin-top: auto;
+  }
+
+  /* زر واتساب ثابت */
+  #whatsapp {
+    position: fixed;
+    bottom: 25px;
+    right: 25px;
+    background: #25D366;
+    color: white;
+    width: 60px;
+    height: 60px;
+    border-radius: 50%;
+    text-align: center;
+    font-size: 30px;
+    line-height: 60px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.3);
+    cursor: pointer;
+    z-index: 1000;
+    transition: transform 0.3s;
+  }
+  #whatsapp:hover {
+    transform: scale(1.1);
+  }
+
+</style>
+</head>
+<body>
+
+<header>
+  <h1>خدمات الويب</h1>
+  <nav>
+    <a href="#home">الرئيسية</a>
+    <a href="#services">الخدمات</a>
+    <a href="#about">من نحن</a>
+    <a href="#contact">تواصل</a>
+  </nav>
+</header>
+
+<section id="home">
+  <h2>مرحبًا بكم!</h2>
+  <p>نقدم أفضل خدمات تصميم وبرمجة المواقع والتسويق الإلكتروني مع خلفية متدرجة متحركة وأزرار احترافية.</p>
+  <a href="#services" class="btn">اطلب خدمتك الآن</a>
+</section>
+
+<section id="services">
+  <h2>خدماتنا</h2>
+  <div class="service">
+    <h3>تصميم مواقع</h3>
+    <p>تصميم مواقع احترافية وسريعة الاستجابة لجميع الأجهزة.</p>
+    <a href="#contact" class="btn">اطلب الخدمة</a>
+  </div>
+  <div class="service">
+    <h3>برمجة تطبيقات</h3>
+    <p>برمجة تطبيقات ويب وموبايل حسب طلبك.</p>
+    <a href="#contact" class="btn">اطلب الخدمة</a>
+  </div>
+  <div class="service">
+    <h3>التسويق الرقمي</h3>
+    <p>خدمات تسويق عبر السوشيال ميديا ومحركات البحث.</p>
+    <a href="#contact" class="btn">اطلب الخدمة</a>
+  </div>
+</section>
+
+<section id="about">
+  <h2>من نحن</h2>
+  <p>فريق متخصص في تصميم وبرمجة المواقع والتسويق الإلكتروني. هدفنا تقديم خدمات احترافية بأسعار مناسبة.</p>
+</section>
+
+<section id="contact">
+  <h2>تواصل معنا</h2>
+  <form onsubmit="openWhatsApp(event)">
+    <label>الاسم:</label><br>
+    <input type="text" id="name" required><br>
+    <label>البريد الإلكتروني:</label><br>
+    <input type="email" id="email" required><br>
+    <label>الرسالة:</label><br>
+    <textarea id="message" required></textarea><br>
+    <button type="submit">إرسال</button>
+  </form>
+</section>
+
+<footer>
+  جميع الحقوق محفوظة &copy; 2025
+</footer>
+
+<!-- زر واتساب ثابت -->
+<div id="whatsapp" onclick="openWhatsApp()">📱</div>
+
+<script>
+  function openWhatsApp(event) {
+    if(event) event.preventDefault();
+    const name = document.getElementById('name')?.value || '';
+    const email = document.getElementById('email')?.value || '';
+    const message = document.getElementById('message')?.value || '';
+    const text = `مرحبا! اسمي: ${name}%0Aالبريد الإلكتروني: ${email}%0Aالرسالة: ${message}`;
+    window.open(`https://wa.me/212780591228?text=${text}`, '_blank');
+  }
+</script>
+
+</body>
+</html>
